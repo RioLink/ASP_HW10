@@ -1,0 +1,26 @@
+﻿@model IEnumerable<ASP_HW10.Models.TodoItem>
+
+<h2>ToDo Список</h2>
+
+<form asp-action="Add" method="post" class="mb-3">
+    <input name="title" class="form-control" placeholder="Нове завдання" />
+    <button class="btn btn-success mt-2">Додати</button>
+</form>
+
+<table class="table table-striped">
+    <thead>
+        <tr><th>Завдання</th><th>Статус</th><th></th></tr>
+    </thead>
+    <tbody>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Title</td>
+            <td>@(item.IsCompleted ? "✅ Виконано" : "⏳ Невиконано")</td>
+            <td>
+                <a asp-action="ToggleComplete" asp-route-id="@item.Id" class="btn btn-sm btn-warning">Змінити</a>
+            </td>
+        </tr>
+    }
+    </tbody>
+</table>

@@ -1,0 +1,11 @@
+﻿@model ASP_HW10.Models.ContactForm
+
+<h2>Ваше повідомлення відправлено!</h2>
+
+<ul class="list-group">
+    <li class="list-group-item"><strong>Ім’я:</strong> @Model.Name</li>
+    <li class="list-group-item"><strong>Email:</strong> @Model.Email</li>
+    <li class="list-group-item"><strong>Повідомлення:</strong> @Model.Message</li>
+</ul>
+
+<a asp-action="Index" class="btn btn-secondary mt-3">Назад</a>

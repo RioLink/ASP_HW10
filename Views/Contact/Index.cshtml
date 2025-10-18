@@ -1,0 +1,19 @@
+﻿@model ASP_HW10.Models.ContactForm
+
+<h2>Контактна форма</h2>
+
+<form asp-action="Submit" method="post">
+    <div class="mb-3">
+        <label>Ім’я</label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label>Email</label>
+        <input asp-for="Email" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label>Повідомлення</label>
+        <textarea asp-for="Message" class="form-control"></textarea>
+    </div>
+    <button class="btn btn-primary">Відправити</button>
+</form>

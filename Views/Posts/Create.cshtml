@@ -1,0 +1,19 @@
+﻿@model ASP_HW10.Models.Post
+
+<h2>Новий пост</h2>
+
+<form asp-action="Create" method="post">
+    <div class="mb-3">
+        <label>Назва</label>
+        <input asp-for="Title" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label>Контент</label>
+        <textarea asp-for="Content" class="form-control"></textarea>
+    </div>
+    <div class="mb-3">
+        <label>Автор</label>
+        <input asp-for="Author" class="form-control" />
+    </div>
+    <button class="btn btn-success">Додати</button>
+</form>
